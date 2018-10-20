@@ -6,7 +6,7 @@ Tips Cerdas Renovasi Ruang Tamu Di Rumah Minimalis
 Melakukan renovasi ruang tamu di rumah minimalis memang butuh banyak persiapan. Ada beberapa aspek penting juga yang harus anda perhatikan dalam melakukan renovasi ruang tamu di rumah minimalis. Apa saja?
 Aspek pertama yang harus anda perhatikan dan disiapkan dengan matang yaitu...
 Anggaran  
-Seperti apa konsep ruang tamu di rumah minimalis anda? Dan dengan konsep tersebut berapa budget yang dibutuhkan?
+http://www.buatlemari.com/ - Seperti apa konsep ruang tamu di rumah minimalis anda? Dan dengan konsep tersebut berapa budget yang dibutuhkan?
 Dua hal ini saling berkesinambungan. Untuk itu anda harus mengonsep konsep ruang tamu yang akan anda renovasi dan berapa anggaran yang diperlukan dengan konsep tersebut. Hitung juga perkiraan post pengeluaran budgetnya supaya anda bisa mengatur keuangan untuk biaya renovasi ruang tamu di rumah minimalis anda.
 Selain anggaran, yang juga perlu anda pikirkan yaitu...
 Waktu  
